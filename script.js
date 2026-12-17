@@ -4,7 +4,8 @@ var WA_NUMBER =
 var SOCIAL = {
   instagram:
     "https://www.instagram.com/musicislandcreation/" /* replace with your Instagram profile link */,
-  website: "https://example.com" /* replace with your website address */,
+  website:
+    "https://musicic.netlify.app/" /* replace with your website address */,
 };
 
 /* Firebase (free database for customer reviews).
